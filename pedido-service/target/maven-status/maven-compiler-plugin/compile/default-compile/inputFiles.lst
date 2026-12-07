@@ -1,0 +1,12 @@
+/Users/gustavoferreirabassani/Developer/Programação/faculdade/microservicos/trabalhoFinal/pedido-service/src/main/java/org/acme/Clients/PaymentClient.java
+/Users/gustavoferreirabassani/Developer/Programação/faculdade/microservicos/trabalhoFinal/pedido-service/src/main/java/org/acme/Clients/ProductClient.java
+/Users/gustavoferreirabassani/Developer/Programação/faculdade/microservicos/trabalhoFinal/pedido-service/src/main/java/org/acme/Controllers/OrderResource.java
+/Users/gustavoferreirabassani/Developer/Programação/faculdade/microservicos/trabalhoFinal/pedido-service/src/main/java/org/acme/DTOs/OrderItemRequestDTO.java
+/Users/gustavoferreirabassani/Developer/Programação/faculdade/microservicos/trabalhoFinal/pedido-service/src/main/java/org/acme/DTOs/OrderRequestDTO.java
+/Users/gustavoferreirabassani/Developer/Programação/faculdade/microservicos/trabalhoFinal/pedido-service/src/main/java/org/acme/DTOs/PaymentRequestDTO.java
+/Users/gustavoferreirabassani/Developer/Programação/faculdade/microservicos/trabalhoFinal/pedido-service/src/main/java/org/acme/DTOs/PaymentResponseDTO.java
+/Users/gustavoferreirabassani/Developer/Programação/faculdade/microservicos/trabalhoFinal/pedido-service/src/main/java/org/acme/DTOs/ProductDTO.java
+/Users/gustavoferreirabassani/Developer/Programação/faculdade/microservicos/trabalhoFinal/pedido-service/src/main/java/org/acme/Models/Order.java
+/Users/gustavoferreirabassani/Developer/Programação/faculdade/microservicos/trabalhoFinal/pedido-service/src/main/java/org/acme/Models/OrderItem.java
+/Users/gustavoferreirabassani/Developer/Programação/faculdade/microservicos/trabalhoFinal/pedido-service/src/main/java/org/acme/Service/OrderService.java
+/Users/gustavoferreirabassani/Developer/Programação/faculdade/microservicos/trabalhoFinal/pedido-service/src/main/java/org/acme/Service/PaymentGateway.java
